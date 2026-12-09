@@ -1,28 +1,3 @@
-<!-- multilingual-discovery:start -->
-**Hycli** — Hycli prepares typed website actions for CLI and MCP, verifies supported reads, and presents accounts, results and change approvals in a local dashboard.
-
-[English](README.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md) · [简体中文](docs/i18n/README.zh-CN.md)
-
-日本語: Webサイトの操作をCLI・MCPのツールとして準備し、読み取り結果と変更承認をローカル画面で確認できるアプリです。
-
-Fork of [Hybirdss/Hycli](https://github.com/Hybirdss/Hycli). See the linked project documentation for upstream authorship, distribution and license terms.
-
-**Start here:** [Get started](README.md#get-started) · [Build guide](docs/BUILD.md) · [License](LICENSE)
-
-<details>
-<summary>Quick answers</summary>
-
-**Can an agent approve its own website changes?**
-
-No. Websites start read-only; changes must be enabled and the exact request approved through the dashboard. CLI and MCP share that execution boundary.
-
-**Does preparing a site guarantee every operation works?**
-
-No. Preparation records checked reads and unresolved capabilities. Authentication, website changes and unavailable browser capabilities can leave actions needing review.
-
-</details>
-<!-- multilingual-discovery:end -->
-
 <p align="center">
   <img src="docs/brand/concepts/hycli-shima-banner-v4.png" alt="Hycli — Websites, ready for AI." width="100%" />
 </p>
